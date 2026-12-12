@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Buy License | Lenient Print</title>
+    <style>
+        :root { --bg: #ffffff; --text: #333333; --nav-text: #555555; --accent: #2e9c69; --border: #eaeaea; }
+        body { font-family: -apple-system, sans-serif; margin: 0; background: var(--bg); color: var(--text); }
+        .navbar { display: flex; justify-content: space-between; padding: 15px 40px; border-bottom: 1px solid var(--border); }
+        .logo { font-size: 1.8rem; font-weight: 800; color: #0A0B0D; text-decoration: none; }
+        .logo span { color: #00FF88; }
+        .nav-links a { text-decoration: none; color: var(--nav-text); margin-left: 25px; font-weight: 500; }
+        .nav-links a:hover, .nav-links a.active { color: var(--accent); }
+        .btn-login { background-color: #4A4A4A; color: white !important; padding: 8px 16px; border-radius: 4px; }
+        .pricing-container { display: flex; justify-content: center; gap: 30px; padding: 60px 20px; flex-wrap: wrap; }
+        .price-card { border: 1px solid var(--border); border-radius: 8px; padding: 40px; width: 300px; text-align: center; box-shadow: 0 4px 10px rgba(0,0,0,0.05); }
+        .price-card.premium { border: 2px solid var(--accent); transform: scale(1.05); }
+        .price { font-size: 3rem; font-weight: bold; color: #0A0B0D; margin: 20px 0; }
+        .price span { font-size: 1rem; color: #666; font-weight: normal; }
+        .features { list-style: none; padding: 0; margin: 30px 0; text-align: left; }
+        .features li { margin-bottom: 15px; color: #555; }
+        .features li::before { content: "✓"; color: var(--accent); font-weight: bold; margin-right: 10px; }
+        .btn-buy { display: block; background: var(--accent); color: white; text-decoration: none; padding: 15px; border-radius: 4px; font-weight: bold; }
+        .btn-buy.outline { background: transparent; border: 2px solid #4A4A4A; color: #4A4A4A; }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <a href="index.html" class="logo">LENIENT <span>PRINT</span></a>
+        <div class="nav-links">
+            <a href="index.html">Download</a>
+            <a href="demo.html">Demo</a>
+            <a href="buy.html" class="active">Buy License</a>
+            <a href="docs.html">Docs</a>
+            <a href="support.html">Support</a>
+            <a href="#" class="btn-login">Login</a>
+        </div>
+    </div>
+    <div class="pricing-container">
+        <div class="price-card">
+            <h2>Starter</h2>
+            <div class="price">$49<span> / one-time</span></div>
+            <ul class="features">
+                <li>1 Local Printer</li>
+                <li>Basic Support</li>
+                <li>Free Updates for 1 Year</li>
+            </ul>
+            <a href="#" class="btn-buy outline">Buy Starter</a>
+        </div>
+        <div class="price-card premium">
+            <h2>Business</h2>
+            <div class="price">$199<span> / one-time</span></div>
+            <ul class="features">
+                <li>Unlimited Printers</li>
+                <li>Priority 24/7 Support</li>
+                <li>Lifetime Updates</li>
+                <li>White-label Branding</li>
+            </ul>
+            <a href="#" class="btn-buy">Buy Business</a>
+        </div>
+    </div>
+</body>
+</html>

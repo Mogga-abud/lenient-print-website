@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Documentation | Lenient Print</title>
+    <style>
+        :root { --bg: #ffffff; --text: #333333; --nav-text: #555555; --accent: #2e9c69; --border: #eaeaea; }
+        body { font-family: -apple-system, sans-serif; margin: 0; background: var(--bg); color: var(--text); line-height: 1.6; }
+        .navbar { display: flex; justify-content: space-between; padding: 15px 40px; border-bottom: 1px solid var(--border); }
+        .logo { font-size: 1.8rem; font-weight: 800; color: #0A0B0D; text-decoration: none; }
+        .logo span { color: #00FF88; }
+        .nav-links a { text-decoration: none; color: var(--nav-text); margin-left: 25px; font-weight: 500; }
+        .nav-links a:hover, .nav-links a.active { color: var(--accent); }
+        .btn-login { background-color: #4A4A4A; color: white !important; padding: 8px 16px; border-radius: 4px; }
+        .docs-container { display: flex; max-width: 1200px; margin: 0 auto; }
+        .sidebar { width: 250px; padding: 40px 20px; border-right: 1px solid var(--border); }
+        .sidebar a { display: block; color: #555; text-decoration: none; padding: 8px 10px; border-radius: 4px; }
+        .sidebar a:hover { background: #f4f4f4; color: var(--accent); }
+        .content { flex: 1; padding: 40px; }
+        h1 { font-size: 2.5rem; color: #0A0B0D; margin-bottom: 10px; }
+        h2 { margin-top: 40px; border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+        pre { background: #f4f4f4; padding: 20px; border-radius: 6px; overflow-x: auto; }
+        code { font-family: monospace; background: #f4f4f4; padding: 2px 5px; border-radius: 4px; }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <a href="index.html" class="logo">LENIENT <span>PRINT</span></a>
+        <div class="nav-links">
+            <a href="index.html">Download</a>
+            <a href="demo.html">Demo</a>
+            <a href="buy.html">Buy License</a>
+            <a href="docs.html" class="active">Docs</a>
+            <a href="support.html">Support</a>
+            <a href="#" class="btn-login">Login</a>
+        </div>
+    </div>
+    <div class="docs-container">
+        <div class="sidebar">
+            <a href="#"><strong>Getting Started</strong></a>
+            <a href="#">Installation</a>
+            <a href="#">Configuration</a>
+            <a href="#"><strong>API Reference</strong></a>
+            <a href="#">POST /print</a>
+            <a href="#">GET /status</a>
+        </div>
+        <div class="content">
+            <h1>API Reference</h1>
+            <p>Lenient Print runs a local HTTP server on port <code>9000</code>. You can send print jobs directly from your web-based POS.</p>
+            <h2>Send a Print Job</h2>
+            <p>Endpoint: <code>POST http://127.0.0.1:9000/print</code></p>
+            <pre>{
+  "type": "receipt",
+  "orderNumber": "ORD-1042",
+  "items": [
+    { "name": "Beef Burger", "quantity": 2 }
+  ]
+}</pre>
+            <h2>Check Printer Status</h2>
+            <p>Endpoint: <code>GET http://127.0.0.1:9000/status</code></p>
+            <p>Returns the current queue of print jobs and printer IP.</p>
+        </div>
+    </div>
+</body>
+</html>
